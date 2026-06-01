@@ -3,7 +3,7 @@ kind: Kustomization
 images:
 - name: 236052538859.dkr.ecr.ap-northeast-2.amazonaws.com/demo-frontend
   newName: 236052538859.dkr.ecr.ap-northeast-2.amazonaws.com/demo-frontend
-  newTag: 5fa4312a
+  newTag: dd12a7f5
 resources:
 - ../../base
 patchesStrategicMerge:
